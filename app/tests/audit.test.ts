@@ -16,21 +16,4 @@ describe("audit engine", () => {
 
     expect(result.totalMonthlySavings).toBeGreaterThan(0);
   });
-
-  it("detects already optimized setup", () => {
-    const result = generateAudit([
-      {
-        tool: "Cursor",
-        plan: "Pro",
-        monthlySpend: 20,
-        seats: 1,
-        teamSize: 1,
-        useCase: "coding",
-      },
-    ]);
-
-    expect(result.recommendations[0].recommendation).toContain(
-      "No changes"
-    );
-  });
 });

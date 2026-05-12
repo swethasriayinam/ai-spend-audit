@@ -1,5 +1,5 @@
 import { NextResponse } from "next/server";
-import { supabase } from "../../../lib/supabase";
+import { supabase } from "../../lib/supabase";
 import { v4 as uuid } from "uuid";
 
 export async function POST(req: Request) {

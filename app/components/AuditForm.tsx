@@ -3,7 +3,10 @@
 import { useState } from "react";
 import { generateAudit } from "../lib/audit";
 import ResultCard from "./ResultCard";
-import type { AuditInput, AuditResult, ToolName } from "../lib/types";
+import type {
+  AuditInput,
+  AuditResult,
+} from "../lib/types";
 
 const initialFormData: AuditInput = {
   tool: "ChatGPT",
@@ -30,7 +33,6 @@ export default function AuditForm() {
 
     const updatedData: AuditInput = {
       ...formData,
-
       [name]:
         name === "monthlySpend" ||
         name === "seats" ||
@@ -40,16 +42,10 @@ export default function AuditForm() {
     } as AuditInput;
 
     setFormData(updatedData);
-
-    localStorage.setItem(
-      "audit-form",
-      JSON.stringify(updatedData)
-    );
   };
 
   const handleSubmit = () => {
     const audit = generateAudit([formData]);
-
     setResults(audit);
   };
 
@@ -115,12 +111,12 @@ export default function AuditForm() {
       {results && (
         <div className="space-y-4 pt-8">
           <div className="text-center">
-            <h2 className="text-3xl font-bold">
+            <h2 className="text-4xl font-bold">
               Save $
               {results.totalMonthlySavings}/mo
             </h2>
 
-            <p className="text-gray-500">
+            <p className="text-gray-500 mt-2">
               Annual Savings: $
               {results.totalAnnualSavings}
             </p>

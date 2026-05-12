@@ -1,12 +1,8 @@
 export type ToolName =
-  | "Cursor"
   | "ChatGPT"
   | "Claude"
-  | "GitHub Copilot"
-  | "Gemini"
-  | "OpenAI API"
-  | "Anthropic API"
-  | "Windsurf";
+  | "Cursor"
+  | "GitHub Copilot";
 
 export interface AuditInput {
   tool: ToolName;
@@ -18,8 +14,8 @@ export interface AuditInput {
 }
 
 export interface Recommendation {
-  currentSpend: number;
   recommendation: string;
+  currentSpend: number;
   savings: number;
   reason: string;
 }
@@ -27,6 +23,5 @@ export interface Recommendation {
 export interface AuditResult {
   totalMonthlySavings: number;
   totalAnnualSavings: number;
-  credexRecommended: boolean;
   recommendations: Recommendation[];
 }
