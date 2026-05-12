@@ -55,7 +55,7 @@ export default function AuditForm() {
         name="tool"
         value={formData.tool}
         onChange={handleChange}
-        className="w-full border p-3 rounded"
+        className="w-full border border-gray-300 p-3 rounded text-black placeholder:text-gray-500 bg-white"
       >
         <option value="ChatGPT">ChatGPT</option>
         <option value="Claude">Claude</option>
@@ -71,7 +71,7 @@ export default function AuditForm() {
         placeholder="Plan"
         value={formData.plan}
         onChange={handleChange}
-        className="w-full border p-3 rounded"
+        className="w-full border border-gray-300 p-3 rounded text-black placeholder:text-gray-500 bg-white"
       />
 
       <input
@@ -80,7 +80,7 @@ export default function AuditForm() {
         placeholder="Monthly Spend"
         value={formData.monthlySpend}
         onChange={handleChange}
-        className="w-full border p-3 rounded"
+        className="w-full border border-gray-300 p-3 rounded text-black placeholder:text-gray-500 bg-white"
       />
 
       <input
@@ -89,7 +89,7 @@ export default function AuditForm() {
         placeholder="Seats"
         value={formData.seats}
         onChange={handleChange}
-        className="w-full border p-3 rounded"
+        className="w-full border border-gray-300 p-3 rounded text-black placeholder:text-gray-500 bg-white"
       />
 
       <input
@@ -98,7 +98,7 @@ export default function AuditForm() {
         placeholder="Team Size"
         value={formData.teamSize}
         onChange={handleChange}
-        className="w-full border p-3 rounded"
+        className="w-full border border-gray-300 p-3 rounded text-black placeholder:text-gray-500 bg-white"
       />
 
       <button
